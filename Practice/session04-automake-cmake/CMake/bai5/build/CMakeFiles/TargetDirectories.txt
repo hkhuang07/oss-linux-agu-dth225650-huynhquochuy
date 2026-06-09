@@ -1,0 +1,3 @@
+/home/student/oss/CMake/bai5/build/CMakeFiles/rebuild_cache.dir
+/home/student/oss/CMake/bai5/build/CMakeFiles/edit_cache.dir
+/home/student/oss/CMake/bai5/build/CMakeFiles/bai5.dir

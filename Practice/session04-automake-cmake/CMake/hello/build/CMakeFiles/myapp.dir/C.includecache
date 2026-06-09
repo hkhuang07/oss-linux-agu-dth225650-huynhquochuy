@@ -1,0 +1,16 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/student/oss/CMake/hello/src/func.c
+stdio.h
+-
+
+/home/student/oss/CMake/hello/src/main.c
+stdio.h
+-
+

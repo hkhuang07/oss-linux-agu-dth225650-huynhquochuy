@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: mymath
+Version: 0.1.0
+Summary: A simple math OSS package
+Author-email: Huynh Quoc Huy <huy.student@email.com>
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+# mymath
+A simple Python math package.
+## Functions
+- add(x, y), sub(x, y), mul(x, y), div(x, y)
+## Example
+```python
+from mymath import add
+print(add(2, 3))

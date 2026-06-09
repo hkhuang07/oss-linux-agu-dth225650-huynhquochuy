@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/mymath/__init__.py
+src/mymath/operations.py
+src/mymath.egg-info/PKG-INFO
+src/mymath.egg-info/SOURCES.txt
+src/mymath.egg-info/dependency_links.txt
+src/mymath.egg-info/top_level.txt
+tests/test_script.py

@@ -1,0 +1,3 @@
+/home/student/oss/CMake/hello/build/CMakeFiles/rebuild_cache.dir
+/home/student/oss/CMake/hello/build/CMakeFiles/edit_cache.dir
+/home/student/oss/CMake/hello/build/CMakeFiles/myapp.dir

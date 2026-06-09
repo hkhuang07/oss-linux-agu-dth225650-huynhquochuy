@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imgtool"
+version = "0.1.0"
+description = "Image preprocessing CLI tool for resize, crop, and mask generation"
+readme = "README.md"
+requires-python = ">=3.8"
+
+authors = [
+    { name = "Student Name", email = "student@email.com" }
+]
+
+license = { text = "MIT" }
+
+keywords = ["image-processing", "cli", "preprocessing", "oss"]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+# ===== Runtime dependencies =====
+dependencies = [
+    "Pillow>=9.0",
+]
+
+# ===== CLI entry point =====
+[project.scripts]
+imgtool = "imgtool.cli:main"
+
+# ===== Optional dependencies (dev/test) =====
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "flake8",
+    "black",
+]
+
+# ===== Tool configurations =====
+[tool.black]
+line-length = 88
+target-version = ["py38"]
+
+[tool.flake8]
+max-line-length = 88
+exclude = [
+    "venv",
+    "build",
+    "dist",
+    "__pycache__",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

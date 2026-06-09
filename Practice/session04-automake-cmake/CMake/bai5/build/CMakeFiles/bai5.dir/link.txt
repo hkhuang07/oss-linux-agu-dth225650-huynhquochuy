@@ -1,0 +1,1 @@
+/usr/bin/cc    CMakeFiles/bai5.dir/src/main.c.o CMakeFiles/bai5.dir/src/fun1.c.o CMakeFiles/bai5.dir/src/fun2.c.o CMakeFiles/bai5.dir/src/fun3.c.o  -o bai5   -L/home/student/OSS/zlib/lib  -Wl,-rpath,/home/student/OSS/zlib/lib -lz 

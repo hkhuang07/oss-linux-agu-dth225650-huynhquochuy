@@ -1,0 +1,27 @@
+password: winsinhvien@20
+
+- pwd: thư mục hiện tại
+- ls: liệt kê
+
+- cd: chuyển đổi thư mục
+- mkdir: tạo directory
+- cp: copy file thư mục
+- mv: chuyển đổi file thư mục
+- cat: đọc file 
+- more: đọc file có mũi tên lên xuống
+- rm: xóa file folder
+- head -10 : đọc 10 dòng đầu
+- tail -10 : đọc 10 dòng cuối
+- ps -ax: 
+- ps -ax | grep firefox
+- kill -9 [ID]
+- diff file1 file2
+- df : xem dung lượng
+- find [tên] "*.txt"
+- find /etc "passwd" | grep passwd
+- top
+- sudo apt update
+- sudo apt install tên_gói
+- tải file XAMPP,   chmod +x Shell.zip
+- sudo apt install git -y
+- sudo opt/lampp/manager-linux-x64.run*

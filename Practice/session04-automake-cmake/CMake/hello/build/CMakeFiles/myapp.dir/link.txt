@@ -1,0 +1,1 @@
+/usr/bin/cc    CMakeFiles/myapp.dir/src/main.c.o CMakeFiles/myapp.dir/src/func.c.o  -o myapp 
